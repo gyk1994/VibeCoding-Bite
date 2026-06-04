@@ -1,0 +1,45 @@
+Hi Claude, I want to quickly write a customized "What to Eat Today" Web App via Vibe coding. The web name is Bite.
+
+Please use a modern minimalist design with a playful/childlike style (light mode, exquisite borders, high-quality micro-animations, and clean typography). Please refer to the skills in D:\ClaudeCode\SKILL.
+I hope to have some animated interactions and Canvas designs. Web icon is here： 
+
+Please help me implement the following core features and page structure:
+1. Core Interaction Logic (Three Core Input Dimensions)
+Provide three highly intuitive filters at the top of the page. After users adjust the parameters, they can click a large "Generate Today's Suggestion" button.
+Dimension A: [Afternoon Endurance Requirement] (Slider)
+1-2 hours: Recommend light meals, salads, low carb (to prevent sleepiness)
+3-4 hours: Regular meals, noodles/rice dishes
+5+ hours (Overtime): High carb, high energy (burgers, heavy oil/salt, popular delivery items)
+
+Dimension B: [Travel/Acquisition Method] (Segmented Control)
+Direct to Desk (Downstairs/Cafeteria)
+Special Forces Training (Requires walking/cycling over 1 km)
+SF Express Free Shipping (Delivery only)
+
+Dimension C: [Special Scenario Mode] (One-click Tab/Card Switch)
+Normal Mode (Default)
+Post-Meeting Meltdown (Urgent need for high sugar/heavy spicy/iced Americano to recover)
+Family/Baby-friendly Mode (Highly valuing space-friendly, light flavors, stroller-accessible spots)
+Crazy Thursday/Friday Indulgence (Filter out all healthy food, leave only junk food)
+
+2. Result Display Area (High Sense of Ritual)
+After clicking generate, there should be a brief and exquisite "Calculating/Shuffling" transition animation.
+The final card will pop up elegantly, displaying: Restaurant Name, Core Recommended Item, Recommendation Reason.
+Minimalist Review Comment: Mimic a code review style by adding a small line of comment at the bottom (e.g., LGTM. Perfectly matches your afternoon endurance needs. or Warning: Detected that you just finished a meeting; heavy spicy defense mechanism automatically triggered.).
+Tsundere Interception Mechanism: If the user clicks "Change another one" consecutively more than 3 times, a friendly pop-up will tease: "You actually already have the answer in your heart, stop hesitating, just eat this!"
+
+3. Data Layer (Mock Data)
+A JSON array will serve as the base database, with each restaurant containing the following fields. The realistic restaurant data will be added by the users themselves and can be saved in Supabase for cloud synchronization. Users can favorite their preferred restaurants; there should be a page displaying all user-added restaurants, and it should allow filtering restaurants based on favorites.
+```json
+[
+  {
+    "id": 1,
+    "name": "麦当劳",
+    "tags": ["高碳水", "外卖", "放纵"],
+    "batteryMin": 4, 
+    "deliveryType": "外卖",
+    "scenarios": ["疯狂星期四/周五放纵", "正常模式"],
+    "recommend": "双层吉士汉堡套餐",
+    "reviewComment": "LGTM. 经典高能方案，支持快速部署。"
+  }
+]
